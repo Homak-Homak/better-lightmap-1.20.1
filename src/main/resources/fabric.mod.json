@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "better-lightmap",
+	"version": "${version}",
+	"name": "Better Lightmap",
+	"description": "Makes the lightmap a little more immersive by introducing color difference between light levels",
+	"authors": [
+		"Homak"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/better-lightmap/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"client": [
+			"silly.homak.betterlightmap.BLClient"
+		],
+		"modmenu": [
+			"silly.homak.betterlightmap.config.ModMenuIntegration"
+		]
+	},
+	"mixins": [
+		"better-lightmap.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}

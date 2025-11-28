@@ -1,0 +1,13 @@
+{
+  "text.autoconfig.betterlightmap.title": "Better Lightmap Configuration",
+  "text.autoconfig.betterlightmap.option.enabled": "Enabled",
+  "text.autoconfig.betterlightmap.option.colors": "Color Options",
+  "text.autoconfig.betterlightmap.option.colors.brightColor": "Bright Color",
+  "text.autoconfig.betterlightmap.option.colors.brightColor.@Tooltip": "The color applied to the bright light levels",
+  "text.autoconfig.betterlightmap.option.colors.brightStrength": "Bright Color Blending (precent)",
+  "text.autoconfig.betterlightmap.option.colors.brightStrength.@Tooltip": "How much the Bright Color affects the bright light levels",
+  "text.autoconfig.betterlightmap.option.colors.darkColor": "Dark Color",
+  "text.autoconfig.betterlightmap.option.colors.darkColor.@Tooltip": "The color applied to the dark light levels",
+  "text.autoconfig.betterlightmap.option.colors.darkStrength": "Dark Color Blending (precent)",
+  "text.autoconfig.betterlightmap.option.colors.darkStrength.@Tooltip": "How much the Dark Color affects the dark light levels"
+}
